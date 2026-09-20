@@ -76,3 +76,5 @@ fresh virtual environment without an index, then exercises the installed CLI.
 - [Security policy](SECURITY.md)
 - [Contributing guide](CONTRIBUTING.md)
 - [MIT license](LICENSE)
+
+Compatible with sovereign-style local governance patterns.
