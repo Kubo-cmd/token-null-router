@@ -20,6 +20,7 @@ IGNORED = {
     ".ruff_cache",
     ".state",
     ".venv",
+    ".tmp-verify",
     "__pycache__",
     "build",
     "dist",
